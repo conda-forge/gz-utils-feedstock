@@ -99,6 +99,4 @@ about:
 
 extra:
   recipe-maintainers:
-    - wolfv
-    - traversaro
-    - Tobias-Fischer
+    - conda-forge/gz-sim
